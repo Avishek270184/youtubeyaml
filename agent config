@@ -1,0 +1,17 @@
+Server URL: https://dev.azure.com/<organization>
+
+Authentication Type: PAT
+
+Personal Access Token: <PAT>
+Open your Azure DevOps organization.
+Click User Settings → Personal Access Tokens.
+Create a token with:
+Agent Pools (Read & Manage)
+Deployment Groups (optional)
+
+
+Agent Pool: Default
+
+Agent Name: Windows-Agent-01
+
+Work Folder: _work
